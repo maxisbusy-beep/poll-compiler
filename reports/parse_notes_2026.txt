@@ -17,7 +17,7 @@
 2026-GOV-PA: 2 poll tables, kept Josh Shapiro vs Stacy Garrity
 2026-GOV-RI: 6 poll tables, kept Helena Foulkes vs Aaron Guckian vs Ken Block
 2026-GOV-TN: 2 poll tables, kept Marsha Blackburn vs Jerri Green vs David Hatley
-2026-GOV-TX: 2 poll tables, kept Greg Abbott vs Gina Hinojosa vs Pat Dixon
+2026-GOV-TX: 2 poll tables, kept Greg Abbott vs Gina Hinojosa
 2026-HOUSE-AK-1: 7 poll tables, kept Nick Begich III vs Eric Hafner vs Jim McDermott
 2026-HOUSE-VT-1: 2 poll tables, kept Becca Balint vs Gerald Malloy
 2026-HOUSE-CO-3: 2 poll tables, kept Jeff Hurd vs Dwayne Romero
@@ -60,7 +60,7 @@
 2026-SEN-NC: 4 poll tables, kept Michael Whatley vs Roy Cooper
 2026-SEN-OK: 2 poll tables, kept Kevin Hern vs N'Kiyla Jasmine Thomas
 2026-SEN-SD: 3 poll tables, kept Mike Rounds vs Brian Bengs
-2026-SEN-TX: 15 poll tables, kept Ken Paxton vs James Talarico vs Ted Brown
+2026-SEN-TX: 15 poll tables, kept Ken Paxton vs James Talarico
 2026-SEN-VA: 4 poll tables, kept Mark Warner vs Bert Mizusawa
 2026-SEN-FL-S: 4 poll tables, kept Ashley Moody vs Angie Nixon
 2026-SEN-OH-S: 2 poll tables, kept Jon Husted vs Sherrod Brown
